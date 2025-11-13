@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.exe
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.deps.json
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.runtimeconfig.json
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.dll
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.pdb
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.AssemblyInfo.cs
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.dll
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\refint\ConsoleApp40.dll
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.pdb
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.genruntimeconfig.cache
+C:\Users\Student\source\repos\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ref\ConsoleApp40.dll
